@@ -6,7 +6,7 @@ ibwm.prg: main.s sid_header.s player.s musicdata.s scroller.txt screen.bin
 		vasm6502_oldstyle -Fbin -DSTANDALONE=0 -DCOMPRESSED=0 main.s -o ibwm.2sid
 		bash exomizer.sh
 #		sidplayfp ibwm.2sid
-		denise ibwm_c.prg
+		denise ibwm.prg
 #		retrodebugger ibwm.prg
 
 screen.bin: screen.s
