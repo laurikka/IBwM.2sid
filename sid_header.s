@@ -1,5 +1,4 @@
 ;# sid header file #####################################################################
-;    org $1000-$7c
     ascii "PSID"                            ; magicid PSID or RSID
     byte 0,3                                ; version 3
     byte 0,$7c                              ; dataoffset - $76 for v1, 7c for v2 and v3
@@ -9,7 +8,6 @@
     byte 0,1                                ; songs
     byte 0,1                                ; startsong
     byte 0,0,0,0                            ; speed bit per song, 0 vblank, 1 cia
-;    org $1000-$7c+$16
     org $16
     ascii "IBwM"                            ; title,    31 characters
     org $36

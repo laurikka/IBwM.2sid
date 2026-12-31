@@ -778,9 +778,8 @@ scrolltext:
     byte 0                      ; zero resets the scroller
 
     else                        ; endif for standalone from the beginning
-;    include sid_header.s
-    org $1000
-    endif                       ; endif for sid header
+    org $1000                   ; place music data at $1000 if not standalone
+    endif                       ; endif for standalone
 
 music:
     include player.s
