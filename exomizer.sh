@@ -1,0 +1,1 @@
+exomizer sfx 2048 ibwm.prg -o ibwm.prg -s 'lda #$00 sta $d021' -x 'lda $fb eor #$01 sta $fb beq skip lda $fc eor #$08 sta $d020 sta $fb sta $fc skip:'
